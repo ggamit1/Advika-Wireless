@@ -1,0 +1,50 @@
+DEX 41432 32 methods 3 classes
+51024 aefd3ad7a1e908ab2f12d7fc618b68919c213af7f397251fd2580a0db994f39f
+APK v2 signature, certificate and 3 section hashes OK
+manifest {'package': 'in.amit.advikawireless', 'versionCode': 1, 'versionName': '1.0'}
+uses-sdk {'minSdkVersion': 31, 'targetSdkVersion': 34}
+uses-permission {'name': 'android.permission.TRANSMIT_IR'}
+uses-permission {'name': 'android.permission.BLUETOOTH_CONNECT'}
+uses-permission {'name': 'android.permission.BLUETOOTH_ADVERTISE'}
+uses-feature {'name': 'android.hardware.consumerir', 'required': 0}
+uses-feature {'name': 'android.hardware.bluetooth', 'required': 0}
+application {'theme': 16973833, 'label': 'Advika Wireless Remote', 'icon': 2130771968, 'allowBackup': 0}
+activity {'name': 'in.amit.advikawireless.Main', 'exported': 4294967295}
+intent-filter {}
+action {'name': 'android.intent.action.MAIN'}
+category {'name': 'android.intent.category.LAUNCHER'}
+HidCallback; <init> 6
+HidCallback; onAppStatusChanged 28
+HidCallback; onConnectionStateChanged 40
+HidCallback; onGetReport 26
+HidCallback; onSetProtocol 12
+HidCallback; onVirtualCableUnplug 19
+Main; <init> 14
+Main; bluetoothKey 531
+Main; btStatus 3
+Main; customNec 106
+Main; discover 29
+Main; discoverBluetooth 6
+Main; dispatchKeyEvent 53
+Main; enableBluetooth 6
+Main; infrared 4866
+Main; initBt 109
+Main; onActivityResult 14
+Main; onCreate 51
+Main; onDestroy 7
+Main; onRequestPermissionsResult 21
+Main; permissions 20
+Main; post 11
+Main; reconnect 34
+Main; reconnectBluetooth 6
+Main; register 96
+Main; run 74
+Main; stop 29
+Main; stopBluetooth 6
+Main; tap 6
+Profile; <init> 6
+Profile; onServiceConnected 29
+Profile; onServiceDisconnected 16
+Verified all three class records, bridge annotations, native branches, HID descriptor/reports, and fixed IR waveforms
+Executed emitted native bytecode against mock Android services: IR codes and custom NEC, HID registration/connection/press-release/boot mode, permissions, discoverability, hardware keys passed
+IR emitter test, profile confirmation and change, custom NEC validation, Bluetooth registration and pairing UI, all keys, hold/release, slider, power debounce, hardware volume, mode persistence passed

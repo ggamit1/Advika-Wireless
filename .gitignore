@@ -1,0 +1,9 @@
+.localkey
+.cert
+classes.dex
+__pycache__/
+.gradle/
+local.properties
+app/build/
+build/
+*.apk
